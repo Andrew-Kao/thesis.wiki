@@ -6,7 +6,7 @@ How do minority enclaves affect social and economic outcomes?
 
 Spanish television data as instrument for minority participation [spatial RD] which allows us to examine the effect on other kinds of political outcomes.
 
-Link to original [paper](https://www.benjnewman.com/uploads/1/2/2/1/122135844/velez_newman_tuninginnotturningout_ajps.pdf)
+Link to original Velez and Newman's [paper](https://www.benjnewman.com/uploads/1/2/2/1/122135844/velez_newman_tuninginnotturningout_ajps.pdf)
 
 ## Outcomes
 
