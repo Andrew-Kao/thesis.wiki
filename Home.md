@@ -13,6 +13,7 @@ Link to original Velez and Newman's [paper](https://www.benjnewman.com/uploads/1
 Evidence of enclave formation:
 * Use ACS for ancestry and can tie to county
 * Use TOA instrument?
+
 Most social indicators tie into this idea
 
 ## Outcomes
