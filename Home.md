@@ -16,7 +16,7 @@ Link to original Velez and Newman's [paper](https://www.benjnewman.com/uploads/1
 * Ton of religion [data](https://www.google.com/search?q=religion+data&oq=religion+data&aqs=chrome.0.0l6.1492j0j1&sourceid=chrome&ie=UTF-8), see if any is relevant
 * Google trend searches for “jobs" "employment" in Spanish
 * County level : IAT - Spanish language  vs regular
-* [Spatial Segregation]( https://s4.ad.brown.edu/Projects/Diversity/Data/Data.htm#WP)
+* [Spatial Segregation](https://s4.ad.brown.edu/Projects/Diversity/Data/Data.htm)
 * Business datasets (like Rich Sea) to see corporate activity - social buildings, like bars or bowling allies — realtor datasets?   [overlap with GIS]
 * Business owners, foreign subsidiaries [here]( https://www.bvdinfo.com/en-us/our-products/data/international/orbis)
 * Firms and Business permits: See Washington [here](https://secure.dor.wa.gov/gteunauth/_/)  and Florida has [plenty too](https://www.google.com/search?client=firefox-b-1-d&q=florida+business+permit+search)
