@@ -8,6 +8,13 @@ Spanish television data as instrument for minority participation [spatial RD] wh
 
 Link to original Velez and Newman's [paper](https://www.benjnewman.com/uploads/1/2/2/1/122135844/velez_newman_tuninginnotturningout_ajps.pdf)
 
+## First Stage
+
+Evidence of enclave formation:
+* Use ACS for ancestry and can tie to county
+* Use TOA instrument?
+Most social indicators tie into this idea
+
 ## Outcomes
 
 * Google Maps [API](https://developers.google.com/maps/documentation/) - business names
