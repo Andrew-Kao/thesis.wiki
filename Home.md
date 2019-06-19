@@ -1,12 +1,12 @@
-# Research Question
+## Research Question
 
 How do minority enclaves affect social and economic outcomes?
 
-# Exog Variation
+## Exog Variation
 
 Spanish television data as instrument for minority participation [spatial RD] which allows us to examine the effect on other kinds of political outcomes.
 
-# Outcomes
+## Outcomes
 
 Google Maps [API](https://developers.google.com/maps/documentation/)
 
@@ -26,8 +26,11 @@ County level : IAT - Spanish language 
 [Spatial Segregation]( https://s4.ad.brown.edu/Projects/Diversity/Data/Data.htm#WP)
 
 Business datasets (like Rich Sea) to see corporate activity - social buildings, like bars or bowling allies — realtor datasets? 
+
 Also, antisocial/sin activities - things like drugs (how to measure? arrests?) or porn (google search trends) (Alexa geographically limited?)
+
  Courts and torts - what is publicly available? Police activity?
+
  Local college enrolment rates (FOI)
 
   Facebook index, social connectedness (JEP) [see here](https://www.aeaweb.org/articles?id=10.1257/jep.32.3.259)
@@ -37,5 +40,7 @@ Find voter registration statistics a la [Florida](https://dos.myflorida.com/elec
 See Jensen and Oster (stats on domestic violence etc.? hate crimes?) [here](https://www.brown.edu/research/projects/oster/sites/brown.edu.research.projects.oster/files/uploads/tvwomen.pdf)
 
 Firms: Business permits?
+
+See Washington [here](https://secure.dor.wa.gov/gteunauth/_/)
 
 Business owners, foreign subsidiaries [here]( https://www.bvdinfo.com/en-us/our-products/data/international/orbis)
