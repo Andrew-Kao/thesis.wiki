@@ -28,6 +28,11 @@ Link to original Velez and Newman's [paper](https://www.benjnewman.com/uploads/1
 * See Jensen and Oster (stats on domestic violence etc.? hate crimes?) [here](https://www.brown.edu/research/projects/oster/sites/brown.edu.research.projects.oster/files/uploads/tvwomen.pdf)
 
 
+## Other
+
+* [Literature review](https://github.com/Andrew-Kao/thesis/wiki/Literature)
+* [Things to ponder](https://github.com/Andrew-Kao/thesis/wiki/Things-to-Ponder)
+
 
 Random thoughts:
 
