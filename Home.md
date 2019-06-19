@@ -27,6 +27,8 @@ Link to original Velez and Newman's [paper](https://www.benjnewman.com/uploads/1
 * Find voter registration statistics a la [Florida](https://dos.myflorida.com/elections/data-statistics/voter-registration-statistics/)
 * See Jensen and Oster (stats on domestic violence etc.? hate crimes?) [here](https://www.brown.edu/research/projects/oster/sites/brown.edu.research.projects.oster/files/uploads/tvwomen.pdf)
 
+Other data things of use:
+* [General resources](https://github.com/Andrew-Kao/thesis/wiki/General-Resources)
 
 ## Other
 
