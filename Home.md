@@ -41,6 +41,6 @@ See Jensen and Oster (stats on domestic violence etc.? hate crimes?) [here](http
 
 Firms: Business permits?
 
-See Washington [here](https://secure.dor.wa.gov/gteunauth/_/)
+See Washington [here](https://secure.dor.wa.gov/gteunauth/_/)  and Florida has [plenty too](https://www.google.com/search?client=firefox-b-1-d&q=florida+business+permit+search)
 
 Business owners, foreign subsidiaries [here]( https://www.bvdinfo.com/en-us/our-products/data/international/orbis)
