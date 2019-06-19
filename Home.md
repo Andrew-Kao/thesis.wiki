@@ -1,0 +1,36 @@
+
+
+
+Google Maps[API](https://developers.google.com/maps/documentation/)
+
+Compare travel times on Sunday morning vs. Saturday morning and Sunday afternoon for controls; the DD should be based on a RD using something like the opening of a new amenity (sports centre, theatre etc.) —> These should reduce the effect size since they would increase driving, and not decrease it 
+So far, this is just a substitution story.    [Confounds -> (1): Amenities opening linked to demographic changes (ex younger/athiest whatever), and lower church going (1R): Wouldn’t work on the small time frames we care about (6 months etc.)]
+
+Geo-tweet [data](https://dataverse.harvard.edu/dataverse/harvard/?q=geo)?? [here](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/3NCMB6) — people tweeting about non-religious things [like sports, bars etc.] and control with total number of other tweets or something like that [total number of religious tweets?] 
+
+Ton of religion [data](https://www.google.com/search?q=religion+data&oq=religion+data&aqs=chrome.0.0l6.1492j0j1&sourceid=chrome&ie=UTF-8), see if any is relevant
+
+See GIS Open Street Map?
+
+Google trend searches for “jobs" "employment" in Spanish; also tweets
+
+Spanish television data as instrument for minority participation [spatial RD] which allows us to examine the effect on other kinds of political outcomes.
+
+County level : IAT - Spanish language 
+
+[Spatial Segregation] ( https://s4.ad.brown.edu/Projects/Diversity/Data/Data.htm#WP)
+
+Business datasets (like Rich Sea) to see corporate activity - social buildings, like bars or bowling allies — realtor datasets? 
+Also, antisocial/sin activities - things like drugs (how to measure? arrests?) or porn (google search trends) (Alexa geographically limited?)
+ Courts and torts - what is publicly available? Police activity?
+ Local college enrolment rates (FOI)
+
+  Facebook index, social connectedness (JEP) [see here](https://www.aeaweb.org/articles?id=10.1257/jep.32.3.259)
+
+Find voter registration statistics a la [Florida](https://dos.myflorida.com/elections/data-statistics/voter-registration-statistics/)
+
+See Jensen and Oster (stats on domestic violence etc.? hate crimes?) [here](https://www.brown.edu/research/projects/oster/sites/brown.edu.research.projects.oster/files/uploads/tvwomen.pdf)
+
+Firms: Business permits?
+
+Business owners, foreign subsidiaries [here]( https://www.bvdinfo.com/en-us/our-products/data/international/orbis)
