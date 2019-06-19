@@ -3,3 +3,4 @@
 
 ### Enclaves
 * _Logan, John R., and Richard Alba. "Minority niches and immigrant enclaves in New York and Los Angeles: Trends and impacts." Immigration and opportunity: Race, ethnicity, and employment in the United States (1999): 172-93._  Says that Mexicans and Puerto Ricans unlikely to enclave, but Cubans are. Findings are that because it reduces training costs, eases job search, enclaves could be good economically, but this turns out to only be the case for Chinese/Koreans and not Latinos [no explanation given as to why]
+* _Wilson, Kenneth L., and Alejandro Portes. "Immigrant enclaves: An analysis of the labor market experiences of Cubans in Miami." American journal of sociology 86, no. 2 (1980): 295-319._ Early paper that says enclaves are chosen by immigrants for returns to human capital investments that don't exist in secondary (periphery) markets that immigrants usually turn to
