@@ -8,3 +8,5 @@ Velez, Newman characterization:
 Replication data for their [code](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/QZNGVJ)
 
 See page 45 of [here](http://www.npstc.org/documents/700mhz_whitepaper.pdf) for potential channel list
+
+Wow somebody actually put together coverage maps [here](https://rabbitears.info/contour.php?appid=1145034)
