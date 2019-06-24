@@ -6,3 +6,5 @@ Velez, Newman characterization:
 `"We evaluate the relationshipbetween ethnic media and political participation usingthe case of Latinos in the United States and employ ageographic regression discontinuity (GRD) approach in-volving FCC reception boundaries that demarcate pointsin space where stations are no longer protected from in-terference. Focusing on the introduction of SLTV sta-tions in North Carolina and Florida, we examine turnoutamong Latinos who fall just inside and just outside thereception boundary for these stations."`
 
 Replication data for their [code](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/QZNGVJ)
+
+See page 45 of [here](http://www.npstc.org/documents/700mhz_whitepaper.pdf) for potential data
