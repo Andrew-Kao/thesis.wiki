@@ -8,6 +8,8 @@ Spanish television data as instrument for minority participation [spatial RD] wh
 
 Link to original Velez and Newman's [paper](https://www.benjnewman.com/uploads/1/2/2/1/122135844/velez_newman_tuninginnotturningout_ajps.pdf)
 
+SLTV info contained [here](https://github.com/Andrew-Kao/thesis/wiki/SLTV)
+
 ## First Stage
 
 Evidence of enclave formation:
