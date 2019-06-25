@@ -10,3 +10,10 @@ Replication data for their [code](https://dataverse.harvard.edu/dataset.xhtml?pe
 See page 45 of [here](http://www.npstc.org/documents/700mhz_whitepaper.pdf) for potential channel list
 
 Wow somebody actually put together coverage maps [here](https://rabbitears.info/contour.php?appid=1145034)
+
+### Propagation Curves
+
+Run calculations [here](https://www.fcc.gov/media/radio/fm-and-tv-propagation-curves)
+
+* HAAT: Height above average terrain, used to see how far the signal propagates
+* ERP: Effective radiated power, accounts for boost/attenuation after raw output
