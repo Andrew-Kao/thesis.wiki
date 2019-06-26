@@ -22,9 +22,9 @@ Most social indicators tie into this idea
 Write-ups:
 * [GIS data](https://github.com/Andrew-Kao/thesis/wiki/GIS-Data)
 * [Firm Data](https://github.com/Andrew-Kao/thesis/wiki/Firm-Data)
+* [Google Maps](https://github.com/Andrew-Kao/thesis/wiki/Google-Maps)
 
 Link Dump:
-* Google Maps [API](https://developers.google.com/maps/documentation/) - business names
 * Geo-tweet [data](https://dataverse.harvard.edu/dataverse/harvard/?q=geo)?? [here](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/3NCMB6) — people tweeting about non-religious things [like sports, bars etc.] and control with total number of other tweets or something like that [total number of religious tweets?]   - or identity based tweets
 * Ton of religion [data](https://www.google.com/search?q=religion+data&oq=religion+data&aqs=chrome.0.0l6.1492j0j1&sourceid=chrome&ie=UTF-8), see if any is relevant
 * Google trend searches for “jobs" "employment" in Spanish
