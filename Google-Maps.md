@@ -4,6 +4,10 @@ Account link [here](https://console.cloud.google.com/google/maps-apis/overview?o
 
 Documentation for usage [here](https://developers.google.com/maps/documentation/distance-matrix/intro)
 
+### How to use this data?
+* Look at business names, see Spanish or not  [check against Spanish \setminus English dictionary]
+* Google Trends API [here](https://www.npmjs.com/package/google-trends-api)
+
 ### Billing Stuff
 Info located [here](https://developers.google.com/maps/billing/understanding-cost-of-use#billing-overview)
 
