@@ -47,6 +47,7 @@ Other data things of use:
 
 * [Literature review](https://github.com/Andrew-Kao/thesis/wiki/Literature)
 * [Things to ponder](https://github.com/Andrew-Kao/thesis/wiki/Things-to-Ponder)
+* [Geospatial Techniques](https://github.com/Andrew-Kao/thesis/wiki/Geospatial-Techniques)
 
 
 Random thoughts:
