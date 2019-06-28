@@ -11,6 +11,10 @@ See page 45 of [here](http://www.npstc.org/documents/700mhz_whitepaper.pdf) for 
 
 Wow somebody actually put together coverage maps [here](https://rabbitears.info/contour.php?appid=1145034)
 
+## Shapefile 
+
+FCC data from 2015 hosted [here](https://data.fcc.gov/download/incentive-auctions/OET-69/)
+
 ### Propagation Curves
 
 Run calculations [here](https://www.fcc.gov/media/radio/fm-and-tv-propagation-curves)
