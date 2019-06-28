@@ -13,7 +13,7 @@ Wow somebody actually put together coverage maps [here](https://rabbitears.info/
 
 ## Shapefile 
 
-FCC data from 2015 hosted [here](https://data.fcc.gov/download/incentive-auctions/OET-69/)
+FCC data from 2015 hosted [here](https://data.fcc.gov/download/incentive-auctions/OET-69/) with documentation [here](https://github.com/Andrew-Kao/thesis/wiki/FCC-2015-Contours)
 
 ### Propagation Curves
 
