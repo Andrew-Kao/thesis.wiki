@@ -3,3 +3,5 @@ We get 2012 SBO data through an API call. However, the maximum level of disaggre
 ### Coding ethnicity
 
 Coded Hispanic. Realistically, we probably just need a dummy?
+
+CitiesSDK can let you match census aggregates easily from lat/long [here](https://uscensusbureau.github.io/citysdk/)
