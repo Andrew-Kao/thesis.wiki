@@ -1,0 +1,5 @@
+We get 2012 SBO data through an API call. However, the maximum level of disaggregationn is at the MSA level (metro/micro-). Thus, our sample size will have to be through multiple numbers of these. Ideally, we would have border cleavages coinciding with SLTV contours; realistically, we'll have to do a % overlap kind of thing?
+
+### Coding ethnicity
+
+Coded Hispanic. Realistically, we probably just need a dummy?
