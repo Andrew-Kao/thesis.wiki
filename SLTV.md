@@ -17,3 +17,9 @@ Run calculations [here](https://www.fcc.gov/media/radio/fm-and-tv-propagation-cu
 
 * HAAT: Height above average terrain, used to see how far the signal propagates
 * ERP: Effective radiated power, accounts for boost/attenuation after raw output
+
+FCC (rough) modern coverage data [here](https://www.fcc.gov/media/television/tv-service-contour-data-points)
+
+TVStudy (FCC software for most recent data) [here](https://www.fcc.gov/oet/tvstudy)
+
+and full credit to Trip for helping me out [here](https://www.satelliteguys.us/xen/threads/obtaining-coverage-contours-data.382877/)
