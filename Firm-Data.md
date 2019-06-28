@@ -1,2 +1,3 @@
 * US Census Survey Business Owners - data [here](https://www.census.gov/data/developers/data-sets/business-owners.html). 2007 and 2012 wave, see if we can find SLTV implemented in that gap. 2007 data is [downloaded](https://www.census.gov/data/datasets/2007/econ/sbo/2007-sbo-pums.html), but 2012 data looks like needs to be retrieved via API call.
     * However, 2007 data looks like it doesn't have location data.
+    * See documentation for SBO data [here](https://github.com/Andrew-Kao/thesis/wiki/SBO-Data)
