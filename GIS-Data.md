@@ -5,3 +5,9 @@
 
 
 General [list](https://gisgeography.com/best-free-gis-data-sources-raster-vector/) (most sourced above already)
+
+
+## Dataverse
+
+### Mass. Shopping Malls
+Link [here](http://hgl.harvard.edu:8080/opengeoportal/?BasicSearchTerm=LayerId%3aHARVARD.SDE.MEAMALL95PT). Not thrilled about it, but we get the name.
