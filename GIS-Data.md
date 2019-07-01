@@ -11,3 +11,6 @@ General [list](https://gisgeography.com/best-free-gis-data-sources-raster-vector
 
 ### Mass. Shopping Malls
 Link [here](http://hgl.harvard.edu:8080/opengeoportal/?BasicSearchTerm=LayerId%3aHARVARD.SDE.MEAMALL95PT). Not thrilled about it, but we get the name.
+
+### Mass. School Enrollment & Births
+Link to schools [here](http://hgl.harvard.edu:8080/opengeoportal/?BasicSearchTerm=LayerId%3aHARVARD.SDE.MEASCHRACE9094) and births [here](http://hgl.harvard.edu:8080/opengeoportal/?BasicSearchTerm=LayerId%3aHARVARD.SDE.MEABR9093). This  one is by race/ethnicity, and might be persuasive for migration arguments, or to demonstrate enclaves in the first place. 
