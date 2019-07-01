@@ -31,3 +31,5 @@ and full credit to Trip for helping me out [here](https://www.satelliteguys.us/x
 ## Station Data
 Found [here](https://www.fcc.gov/media/radio/cdbs-database-public-files)
 * ownership_* files look the most relevant
+
+List of all stations [here](https://en.wikipedia.org/wiki/List_of_television_stations_in_North_America_by_media_market) or [here](https://en.wikipedia.org/wiki/Lists_of_television_stations_in_the_United_States)
