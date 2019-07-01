@@ -27,3 +27,7 @@ FCC (rough) modern coverage data [here](https://www.fcc.gov/media/television/tv-
 TVStudy (FCC software for most recent data) [here](https://www.fcc.gov/oet/tvstudy)
 
 and full credit to Trip for helping me out [here](https://www.satelliteguys.us/xen/threads/obtaining-coverage-contours-data.382877/)
+
+## Station Data
+Found [here](https://www.fcc.gov/media/radio/cdbs-database-public-files)
+* ownership_* files look the most relevant
