@@ -39,6 +39,7 @@ Link Dump:
 *   Facebook index, social connectedness (JEP) [see here](https://www.aeaweb.org/articles?id=10.1257/jep.32.3.259)  - mostly, connection to Spain; but would require lots of SLTV spots
 * Find voter registration statistics a la [Florida](https://dos.myflorida.com/elections/data-statistics/voter-registration-statistics/)
 * See Jensen and Oster (stats on domestic violence etc.? hate crimes?) [here](https://www.brown.edu/research/projects/oster/sites/brown.edu.research.projects.oster/files/uploads/tvwomen.pdf)
+* Hispanic time-series poverty/inequality [here](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/SDXEB4)
 
 Other data things of use:
 * [General resources](https://github.com/Andrew-Kao/thesis/wiki/General-Resources)
