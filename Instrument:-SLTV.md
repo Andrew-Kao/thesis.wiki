@@ -33,3 +33,7 @@ Found [here](https://www.fcc.gov/media/radio/cdbs-database-public-files)
 * ownership_* files look the most relevant
 
 List of all stations [here](https://en.wikipedia.org/wiki/List_of_television_stations_in_North_America_by_media_market) or [here](https://en.wikipedia.org/wiki/Lists_of_television_stations_in_the_United_States), and Spanish [here](https://en.wikipedia.org/wiki/Category:Spanish-language_television_stations_in_the_United_States_by_state)
+
+Ways to get list of Spanish language TV stations:
+- TMS/Gracenote [here](http://developer.tmsapi.com/page/Quickstart_Guide)  -> reached out for customer support, but maybe their API call will be sufficient
+- Freedom of Info [here](https://foiaonline.gov/foiaonline/action/public/home/myCases) with context [here](https://www.fcc.gov/general/foia-0)
