@@ -28,7 +28,7 @@ Link Dump:
 * Geo-tweet [data](https://dataverse.harvard.edu/dataverse/harvard/?q=geo)?? [here](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/3NCMB6) — people tweeting about non-religious things [like sports, bars etc.] and control with total number of other tweets or something like that [total number of religious tweets?]   - or identity based tweets
 * Ton of religion [data](https://www.google.com/search?q=religion+data&oq=religion+data&aqs=chrome.0.0l6.1492j0j1&sourceid=chrome&ie=UTF-8), see if any is relevant
 * Google trend searches for “jobs" "employment" in Spanish
-* County level : IAT - Spanish language  vs regular
+* County level : IAT - Spanish language  vs regular. Data link [here](https://osf.io/y9hiq/wiki/home/)
 * [Spatial Segregation](https://s4.ad.brown.edu/Projects/Diversity/Data/Data.htm)
 * Business datasets (like Rich Sea) to see corporate activity - social buildings, like bars or bowling allies — realtor datasets?   [overlap with GIS]
 * Business owners, foreign subsidiaries [here]( https://www.bvdinfo.com/en-us/our-products/data/international/orbis) 
