@@ -2,5 +2,5 @@
     * However, 2007 data looks like it doesn't have location data.
     * See documentation for SBO data [here](https://github.com/Andrew-Kao/thesis/wiki/SBO-Data)
 * Reference USA: data [here](http://www.referenceusa.com.proxy.uchicago.edu/UsBusiness/Search/Custom/be1f47cbf26f4809878451d2d9ff7f3f) but no API call. Maybe web scraping is the way to go?
-    * First, need to combine this with name classification either data at [name-prism](http://www.name-prism.com/api) (throttles at 60 calls/min even after application), [ethnicolr](https://pypi.org/project/ethnicolr/) (seems better, python library plug-and-chug). Alternatively, develop own ML approach?
+    * First, need to combine this with [name classification](https://github.com/Andrew-Kao/thesis/wiki/Name-Prediction)
     * Then, combine with Google Maps query in order to nail down the RD. This gives us more precision with the RD, but the name match is less precise, and we lose out on other covariates.
