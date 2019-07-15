@@ -17,4 +17,5 @@ Still $300 credit remaining
 ## ArcGIS
 See [here](http://desktop.arcgis.com/en/arcmap/10.3/guide-books/geocoding/geocoding-a-table-of-addresses-about.htm) for going from addresses to lat/long. 
 
-Also limited API [here](https://opencagedata.com/api)
+* OpenCage: Also limited API [here](https://opencagedata.com/api)
+* BatchGeo: One month free trial [here](https://batchgeo.com/pricing/)
