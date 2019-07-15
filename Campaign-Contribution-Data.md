@@ -11,4 +11,5 @@ ______
 * Get data from FEC website
 * Clean to address list
 * ArcGIS to get lat/long
-* Add to database
+
+Then we want to do [names](https://github.com/Andrew-Kao/thesis/wiki/Name-Prediction)
