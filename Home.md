@@ -23,6 +23,7 @@ Write-ups:
 * [GIS data](https://github.com/Andrew-Kao/thesis/wiki/GIS-Data)
 * [Firm Data](https://github.com/Andrew-Kao/thesis/wiki/Firm-Data)
 * [Google Maps](https://github.com/Andrew-Kao/thesis/wiki/Google-Maps)
+* [Campaign Contributions](https://github.com/Andrew-Kao/thesis/wiki/Campaign-Contribution-Data)
 
 Link Dump:
 * Geo-tweet [data](https://dataverse.harvard.edu/dataverse/harvard/?q=geo)?? [here](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/3NCMB6) — people tweeting about non-religious things [like sports, bars etc.] and control with total number of other tweets or something like that [total number of religious tweets?]   - or identity based tweets
