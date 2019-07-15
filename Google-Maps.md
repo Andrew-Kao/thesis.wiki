@@ -15,6 +15,8 @@ Info located [here](https://developers.google.com/maps/billing/understanding-cos
 Still $300 credit remaining
 
 ## ArcGIS
+Need to Microsoft Remote Desktop for vLab to get ArcGIS access
+
 See [here](http://desktop.arcgis.com/en/arcmap/10.3/guide-books/geocoding/geocoding-a-table-of-addresses-about.htm) for going from addresses to lat/long. 
 
 * OpenCage: Also limited API [here](https://opencagedata.com/api)
