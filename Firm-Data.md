@@ -4,3 +4,5 @@
 * Reference USA: data [here](http://www.referenceusa.com.proxy.uchicago.edu/UsBusiness/Search/Custom/be1f47cbf26f4809878451d2d9ff7f3f) but no API call. Maybe web scraping is the way to go?
     * First, need to combine this with [name classification](https://github.com/Andrew-Kao/thesis/wiki/Name-Prediction)
     * Then, combine with Google Maps query in order to nail down the RD. This gives us more precision with the RD, but the name match is less precise, and we lose out on other covariates... or, we use ArcGIS because we get addresses?
+
+Status: Contacted ReferenceUSA for potential API. If not, build web scraper.
