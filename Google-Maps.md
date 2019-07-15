@@ -7,9 +7,14 @@ Documentation for usage [here](https://developers.google.com/maps/documentation/
 ### How to use this data?
 * Look at business names, see Spanish or not  [check against Spanish \setminus English dictionary]
 * Google Trends API [here](https://www.npmjs.com/package/google-trends-api)
+* Get lat/long with Google Maps [here](http://www.nickeubank.com/wp-content/uploads/2015/10/RGIS4_geocoding.html)
 
 ### Billing Stuff
 Info located [here](https://developers.google.com/maps/billing/understanding-cost-of-use#billing-overview)
 
 Still $300 credit remaining
 
+## ArcGIS
+See [here](http://desktop.arcgis.com/en/arcmap/10.3/guide-books/geocoding/geocoding-a-table-of-addresses-about.htm) for going from addresses to lat/long. 
+
+Also limited API [here](https://opencagedata.com/api)
