@@ -14,6 +14,7 @@ SLTV info contained [here](https://github.com/Andrew-Kao/thesis/wiki/Instrument:
 
 Evidence of enclave formation:
 * Use ACS for ancestry and can tie to county
+* ACS/CPS also has language spoken - use as tie? (but Spanish is probably too broad)
 * Use TOA instrument?
 
 Most social indicators tie into this idea
