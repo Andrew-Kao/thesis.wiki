@@ -1,0 +1,1 @@
+County level, but [here](http://cfpb.github.io/api/hmda/fields.html) it is
