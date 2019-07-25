@@ -17,4 +17,4 @@ Link to schools [here](http://hgl.harvard.edu:8080/opengeoportal/?BasicSearchTer
 
 ## Gov
 * Seattle Fire calls [here](https://data.seattle.gov/Public-Safety/Seattle-Real-Time-Fire-911-Calls/kzjm-xkqj) is complete with sp points, but it's just Seattle?
-* HUD data on multifamily units [here](https://catalog.data.gov/dataset/assisted-housing-multifamily-properties-assisted)! It contains manager name, but also income of people inside, and age distributions etc.... this is a gold mine!!!!
+* HUD data on multifamily units [here](https://catalog.data.gov/dataset/assisted-housing-multifamily-properties-assisted)! It contains manager name, but also income of people inside, and age distributions etc, but also % hispanic.... this is a gold mine!!!! 
