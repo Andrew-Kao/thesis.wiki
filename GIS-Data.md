@@ -14,3 +14,6 @@ Link [here](http://hgl.harvard.edu:8080/opengeoportal/?BasicSearchTerm=LayerId%3
 
 ### Mass. School Enrollment & Births
 Link to schools [here](http://hgl.harvard.edu:8080/opengeoportal/?BasicSearchTerm=LayerId%3aHARVARD.SDE.MEASCHRACE9094) and births [here](http://hgl.harvard.edu:8080/opengeoportal/?BasicSearchTerm=LayerId%3aHARVARD.SDE.MEABR9093). This  one is by race/ethnicity, and might be persuasive for migration arguments, or to demonstrate enclaves in the first place. 
+
+## Gov
+* Seattle Fire calls [here](https://data.seattle.gov/Public-Safety/Seattle-Real-Time-Fire-911-Calls/kzjm-xkqj) is complete with sp points, but it's just Seattle?
