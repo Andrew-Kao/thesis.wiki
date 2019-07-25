@@ -6,5 +6,6 @@
     * Then, combine with Google Maps query in order to nail down the RD. This gives us more precision with the RD, but the name match is less precise, and we lose out on other covariates... or, we use ArcGIS because we get addresses?
 * Crunchbase: Open data map [here](https://data.crunchbase.com/docs/open-data-map)
     * Has owner names, given city and organization name we should be able to Google API query.
+* Firms and Business permits: See Washington [here](https://secure.dor.wa.gov/gteunauth/_/)  and Florida has [plenty too](https://www.google.com/search?client=firefox-b-1-d&q=florida+business+permit+search). Chicago has a nice API [here](https://data.cityofchicago.org/Community-Economic-Development/Business-Owners/ezma-pppn). Seattle [here](https://www.seattle.gov/business-licensing-and-taxes/find-a-licensed-business)
 
-Status: Contacted ReferenceUSA for potential API. If not, build web scraper.
+Status: Contacted ReferenceUSA, Experian for potential API. If not, build web scraper.
