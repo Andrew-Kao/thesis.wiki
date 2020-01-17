@@ -7,6 +7,6 @@
 * Crunchbase: Open data map [here](https://data.crunchbase.com/docs/open-data-map)
     * Has owner names, given city and organization name we should be able to Google API query.
 * Firms and Business permits: See Washington [here](https://secure.dor.wa.gov/gteunauth/_/)  and Florida has [plenty too](https://www.google.com/search?client=firefox-b-1-d&q=florida+business+permit+search). Chicago has a nice API [here](https://data.cityofchicago.org/Community-Economic-Development/Business-Owners/ezma-pppn). Seattle [here](https://www.seattle.gov/business-licensing-and-taxes/find-a-licensed-business)
-    * Florida seems most promising.
+    * Florida seems most promising. [Documentation](https://github.com/Andrew-Kao/thesis/wiki/Florida-Business-Data)
 
 Status: Contacted ReferenceUSA, Experian for potential API. If not, build web scraper.
